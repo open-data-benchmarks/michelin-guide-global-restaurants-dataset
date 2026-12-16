@@ -1,0 +1,218 @@
+{
+  "repo": "michelin-guide-global-restaurants-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "michelin_my_maps.parquet",
+      "rows": 19807,
+      "bytes": 6614531,
+      "columns": [
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Address",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Price",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Cuisine",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Longitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Latitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PhoneNumber",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "WebsiteUrl",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Award",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GreenStar",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FacilitiesAndServices",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column23",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column24",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column25",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column26",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column27",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column28",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column29",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column30",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column31",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column32",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column33",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column34",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column35",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column36",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column37",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column38",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column39",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column40",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column41",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column42",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column43",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column44",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column45",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column46",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column47",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column48",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column49",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column50",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
